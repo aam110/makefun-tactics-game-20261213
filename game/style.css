@@ -1,0 +1,35 @@
+/* Lanternfall Tactics page shell: the canvas carries the whole storm-lit board. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #07131f; }
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: Georgia, "Times New Roman", serif;
+  background:
+    radial-gradient(900px 480px at 18% -10%, rgba(255, 190, 84, 0.20), rgba(255, 190, 84, 0) 60%),
+    radial-gradient(1000px 600px at 88% 110%, rgba(38, 118, 160, 0.35), rgba(38, 118, 160, 0) 62%),
+    linear-gradient(160deg, #0a1d2e 0%, #07131f 55%, #040c15 100%);
+}
+#stage { width: min(1280px, 100vw); padding: 10px 10px 4px; }
+#board {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(255, 205, 120, 0.25);
+  cursor: pointer;
+  background: #0b2233;
+}
+body.shot { align-items: flex-start; }
+body.shot #stage { width: 1280px; padding: 0; }
+body.shot #board { border-radius: 0; box-shadow: none; }
+body.shot #hint { display: none; }
+#hint {
+  color: #b9d2de;
+  font-size: 13px;
+  letter-spacing: 0.02em;
+  text-align: center;
+  padding: 7px 8px 9px;
+}
